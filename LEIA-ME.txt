@@ -1,0 +1,5 @@
+Para atualizar seu site:
+1. Extraia este ZIP.
+2. Envie o arquivo index.html para o mesmo repositório do GitHub.
+3. Confirme a substituição do arquivo existente.
+4. Clique em Commit changes.
